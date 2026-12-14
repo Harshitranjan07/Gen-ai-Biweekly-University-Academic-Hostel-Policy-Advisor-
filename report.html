@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>University Academic &amp; Hostel Policy Advisor</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f6f7f3;color:#102e30;margin:0;font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:1080px;margin:auto;padding:38px 44px 24px}
+header{border-bottom:3px solid #176658;padding-bottom:22px}
+.label,footer,.num{font:600 13px/1.5 ui-monospace,Menlo,monospace;letter-spacing:.055em;color:#19675a}
+.label,footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font:normal 41px/1.14 Georgia,serif;letter-spacing:-1.3px;margin:12px 0 0}
+article{display:grid;grid-template-columns:45px 1fr 91px;gap:12px;border-bottom:1px solid #cdd9d4;padding:22px 0}
+.num{font-size:16px}
+h2{font-size:17px;line-height:1.35;margin:0;font-weight:650}
+p{margin:7px 0 0;color:#3c5050}
+aside{display:flex;flex-direction:column;align-items:end;justify-content:space-between;gap:8px}
+strong{font-size:14px;color:#126454}
+button{cursor:pointer;border:1px solid #bcd1ca;background:white;color:#136657;border-radius:6px;font:600 13px system-ui;padding:5px 12px}
+button:hover,button:focus{background:#e1eee7}
+footer{padding:16px 0;font-weight:400;font-size:12px;color:#506862;letter-spacing:0}
+@media(max-width:680px){main{padding:24px 18px}h1{font-size:32px}article{grid-template-columns:30px 1fr}aside{grid-column:2;flex-direction:row;align-items:center}}
+@media print{button{display:none}article{break-inside:avoid}}
+</style>
+<main>
+<header><div class="label"><span>PROJECT 01 &nbsp; / &nbsp; MIRAI SCHOOL OF TECHNOLOGY</span><span>ASSESSMENT RESULTS</span></div>
+<h1>University Academic &amp; Hostel Policy Advisor</h1></header>
+{{rows}}
+<footer><span>Academic &amp; Hostel Policy Handbook &nbsp; · &nbsp; 50 pages</span><span>ChromaDB &nbsp; / &nbsp; {{count}} chunks &nbsp; / &nbsp; local retrieval</span></footer>
+</main>
+<script>
+for(const button of document.querySelectorAll('button')){
+  button.onclick=async()=>{
+    const row=button.closest('article');
+    const source=row.querySelector('strong').textContent;
+    const text=row.querySelector('p').textContent+(source?' ('+source+')':'');
+    try{await navigator.clipboard.writeText(text); button.textContent='Copied'}
+    catch{window.prompt('Copy this answer',text)}
+    setTimeout(()=>button.textContent='Copy',1600);
+  };
+}
+</script>
+</html>

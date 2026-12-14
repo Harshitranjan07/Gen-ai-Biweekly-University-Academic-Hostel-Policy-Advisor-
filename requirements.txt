@@ -1,0 +1,4 @@
+chromadb==1.5.9
+pypdf==7.3.1
+scikit-learn==1.10.0
+numpy==2.5.5

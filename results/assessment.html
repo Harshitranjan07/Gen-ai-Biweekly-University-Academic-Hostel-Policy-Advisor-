@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>University Academic &amp; Hostel Policy Advisor</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f6f7f3;color:#102e30;margin:0;font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:1080px;margin:auto;padding:38px 44px 24px}
+header{border-bottom:3px solid #176658;padding-bottom:22px}
+.label,footer,.num{font:600 13px/1.5 ui-monospace,Menlo,monospace;letter-spacing:.055em;color:#19675a}
+.label,footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font:normal 41px/1.14 Georgia,serif;letter-spacing:-1.3px;margin:12px 0 0}
+article{display:grid;grid-template-columns:45px 1fr 91px;gap:12px;border-bottom:1px solid #cdd9d4;padding:22px 0}
+.num{font-size:16px}
+h2{font-size:17px;line-height:1.35;margin:0;font-weight:650}
+p{margin:7px 0 0;color:#3c5050}
+aside{display:flex;flex-direction:column;align-items:end;justify-content:space-between;gap:8px}
+strong{font-size:14px;color:#126454}
+button{cursor:pointer;border:1px solid #bcd1ca;background:white;color:#136657;border-radius:6px;font:600 13px system-ui;padding:5px 12px}
+button:hover,button:focus{background:#e1eee7}
+footer{padding:16px 0;font-weight:400;font-size:12px;color:#506862;letter-spacing:0}
+@media(max-width:680px){main{padding:24px 18px}h1{font-size:32px}article{grid-template-columns:30px 1fr}aside{grid-column:2;flex-direction:row;align-items:center}}
+@media print{button{display:none}article{break-inside:avoid}}
+</style>
+<main>
+<header><div class="label"><span>PROJECT 01 &nbsp; / &nbsp; MIRAI SCHOOL OF TECHNOLOGY</span><span>ASSESSMENT RESULTS</span></div>
+<h1>University Academic &amp; Hostel Policy Advisor</h1></header>
+
+        <article>
+          <span class="num">Q1</span>
+          <section><h2>I have 72% attendance this semester. How many attendance marks will I receive, and am I eligible to appear for the final examination?</h2><p>At 72% attendance, you receive 4 attendance marks. You are below the 75% minimum and cannot sit the final exam for that subject unless an approved medical exemption buffer (up to 15%) applies.</p></section>
+          <aside><strong>Page 7</strong><button aria-label="Copy Q1 answer">Copy</button></aside>
+        </article>
+        <article>
+          <span class="num">Q2</span>
+          <section><h2>Within how many days after recovery must a student submit supporting documents for Medical Leave? What happens if the documents are submitted after this period?</h2><p>Submit the Medical Leave documents to the Campus Manager within 7 days of recovery, counted from the last day of illness or treatment. Late requests are rejected without exception. The unauthorized absence counts against your attendance percentage with no relaxation.</p></section>
+          <aside><strong>Page 24</strong><button aria-label="Copy Q2 answer">Copy</button></aside>
+        </article>
+        <article>
+          <span class="num">Q3</span>
+          <section><h2>What is the monthly subscription fee for using the campus swimming pool and indoor squash court?</h2><p>[not found]</p></section>
+          <aside><strong></strong><button aria-label="Copy Q3 answer">Copy</button></aside>
+        </article>
+        <article>
+          <span class="num">Q4</span>
+          <section><h2>What minimum percentage of batch-student support is required to propose a new student club, and which authority reviews the proposal first?</h2><p>A new student club needs verified support from at least 40% of the batch. The Faculty Coordinator reviews the formal proposal and budget first and checks feasibility before forwarding it to Management.</p></section>
+          <aside><strong>Page 38</strong><button aria-label="Copy Q4 answer">Copy</button></aside>
+        </article>
+        <article>
+          <span class="num">Q5</span>
+          <section><h2>What is the default WPA2 password for the Mirai_Student_5G campus Wi-Fi network?</h2><p>[not found]</p></section>
+          <aside><strong></strong><button aria-label="Copy Q5 answer">Copy</button></aside>
+        </article>
+<footer><span>Academic &amp; Hostel Policy Handbook &nbsp; · &nbsp; 50 pages</span><span>ChromaDB &nbsp; / &nbsp; 96 chunks &nbsp; / &nbsp; local retrieval</span></footer>
+</main>
+<script>
+for(const button of document.querySelectorAll('button')){
+  button.onclick=async()=>{
+    const row=button.closest('article');
+    const source=row.querySelector('strong').textContent;
+    const text=row.querySelector('p').textContent+(source?' ('+source+')':'');
+    try{await navigator.clipboard.writeText(text); button.textContent='Copied'}
+    catch{window.prompt('Copy this answer',text)}
+    setTimeout(()=>button.textContent='Copy',1600);
+  };
+}
+</script>
+</html>
